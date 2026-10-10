@@ -418,4 +418,102 @@ Last Modified: v1.0 - Initial multilingual sitemap
     <xhtml:link rel="alternate" hreflang="ko" href="https://aeronyx.network/ko/privacy-coordination" />
     <xhtml:link rel="alternate" hreflang="es" href="https://aeronyx.network/es/privacy-coordination" />
   </url>
+  <url>
+    <loc>https://aeronyx.network/protocol</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aeronyx.network/ru/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://aeronyx.network/zh-Hant/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aeronyx.network/zh-Hans/protocol" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeronyx.network/ja/protocol" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeronyx.network/ko/protocol" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://aeronyx.network/es/protocol" />
+  </url>
+  <url>
+    <loc>https://aeronyx.network/ru/protocol</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aeronyx.network/ru/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://aeronyx.network/zh-Hant/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aeronyx.network/zh-Hans/protocol" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeronyx.network/ja/protocol" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeronyx.network/ko/protocol" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://aeronyx.network/es/protocol" />
+  </url>
+  <url>
+    <loc>https://aeronyx.network/zh-Hant/protocol</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aeronyx.network/ru/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://aeronyx.network/zh-Hant/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aeronyx.network/zh-Hans/protocol" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeronyx.network/ja/protocol" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeronyx.network/ko/protocol" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://aeronyx.network/es/protocol" />
+  </url>
+  <url>
+    <loc>https://aeronyx.network/zh-Hans/protocol</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aeronyx.network/ru/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://aeronyx.network/zh-Hant/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aeronyx.network/zh-Hans/protocol" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeronyx.network/ja/protocol" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeronyx.network/ko/protocol" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://aeronyx.network/es/protocol" />
+  </url>
+  <url>
+    <loc>https://aeronyx.network/ja/protocol</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aeronyx.network/ru/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://aeronyx.network/zh-Hant/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aeronyx.network/zh-Hans/protocol" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeronyx.network/ja/protocol" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeronyx.network/ko/protocol" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://aeronyx.network/es/protocol" />
+  </url>
+  <url>
+    <loc>https://aeronyx.network/ko/protocol</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aeronyx.network/ru/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://aeronyx.network/zh-Hant/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aeronyx.network/zh-Hans/protocol" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeronyx.network/ja/protocol" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeronyx.network/ko/protocol" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://aeronyx.network/es/protocol" />
+  </url>
+  <url>
+    <loc>https://aeronyx.network/es/protocol</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeronyx.network/protocol" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://aeronyx.network/ru/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://aeronyx.network/zh-Hant/protocol" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://aeronyx.network/zh-Hans/protocol" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeronyx.network/ja/protocol" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeronyx.network/ko/protocol" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://aeronyx.network/es/protocol" />
+  </url>
 </urlset>

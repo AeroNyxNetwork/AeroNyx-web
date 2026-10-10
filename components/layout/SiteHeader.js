@@ -140,6 +140,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import AeroNyxLogo from '../ui/AeroNyxLogo';
 import DownloadsModal from '../ui/DownloadsModal';
 import { DEFAULT_LOCALE, SUPPORTED_LOCALES, getMessages } from '../../lib/i18n';
+import { getProtocolCopy } from '../../lib/i18n-protocol';
 
 const SiteHeader = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -238,11 +239,15 @@ const SiteHeader = () => {
     { href: "https://github.com/AeroNyxNetwork", label: copy.nav.github, external: true }
   ];
   const protocolCopy = copy.privacyCoordination || {};
+  // [GEO 2026-10-10 by Claude] The first protocol-menu entry now opens /protocol (the accurate
+  // account of what is built and who sees what); it used to point at the homepage with the
+  // retired "encrypted coordination layer" blurb.
+  const protocolPageCopy = getProtocolCopy(locale);
   const protocolSubLinks = [
     {
-      href: '/',
-      label: protocolCopy.overviewLabel || 'Protocol overview',
-      detail: protocolCopy.overviewDetail || 'The encrypted coordination layer',
+      href: '/protocol',
+      label: protocolPageCopy.nav.label,
+      detail: protocolPageCopy.nav.detail,
     },
     {
       href: '/privacy-coordination',
@@ -250,7 +255,7 @@ const SiteHeader = () => {
       detail: protocolCopy.navDetail || 'Proof for blind decentralized infrastructure',
     },
   ];
-  const protocolActive = ['/', '/privacy-coordination'].includes(router.pathname);
+  const protocolActive = ['/protocol', '/privacy-coordination'].includes(router.pathname);
   
   // Handle smooth scrolling for internal links
   const handleNavClick = (e, href) => {

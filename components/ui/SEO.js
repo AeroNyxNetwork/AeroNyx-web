@@ -141,6 +141,9 @@ const getLocaleFromCanonical = (canonical) => {
   return localeCodes.has(firstSegment) ? firstSegment : DEFAULT_LOCALE;
 };
 
+const ENTITY_DESCRIPTION = 'AeroNyx is a privacy network and app: encrypted messaging, a VPN, a private AI assistant and a multi-chain wallet under one key. The node software and the protocol design are open source (AGPL-3.0); the app itself is closed source.';
+const ENTITY_DISAMBIGUATION = 'AeroNyx (aeronyx.network) is a privacy app and network. It is not Nyx VPN, NymVPN, Aeonix Network or the drone-delivery company AERONYX.';
+
 const buildStructuredData = ({
   title,
   description,
@@ -148,8 +151,6 @@ const buildStructuredData = ({
   keywordText,
   ogImage,
 }) => {
-  const entityDescription = description || 'AeroNyx is a blind open coordination protocol for encrypted routing, encrypted messaging, private memory, and autonomous agent coordination.';
-
   return ({
   '@context': 'https://schema.org',
   '@graph': [
@@ -157,16 +158,24 @@ const buildStructuredData = ({
       '@type': 'Organization',
       '@id': ENTITY_ID,
       name: 'AeroNyx',
+      alternateName: ['AeroNyx Network', 'AeroNyx Privacy Network'],
       url: SITE_ORIGIN,
       logo: 'https://binary.aeronyx.network/aeronyx_logo.png',
       sameAs: [
         'https://github.com/AeroNyxNetwork',
+        'https://github.com/AeroNyxNetwork/AeroNyx',
         'https://twitter.com/AeroNyxNetwork',
-        'https://t.me/AeroNyxNetwork',
+        'https://apps.apple.com/app/id6736854944',
         'https://docs.aeronyx.network/',
         'https://app.aeronyx.network/',
       ],
-      description: entityDescription,
+      // [GEO 2026-10-10 by Claude] One stable entity description on every page (the per-page
+      // description belongs on the WebPage node). Engines build the entity from this text; the
+      // old per-page value made the "company" read differently on each URL and, on pages that
+      // passed none, fell back to the retired "coordination layer for agents" positioning.
+      description: ENTITY_DESCRIPTION,
+      disambiguatingDescription: ENTITY_DISAMBIGUATION,
+      slogan: 'Messages, AI and money under one key, on a network that cannot read them.',
     },
     {
       '@type': 'WebSite',
@@ -192,11 +201,22 @@ const buildStructuredData = ({
       '@type': 'SoftwareApplication',
       '@id': `${SITE_ORIGIN}/#aeronyx-app`,
       name: 'AeroNyx',
-      applicationCategory: 'SecurityApplication',
+      alternateName: 'AeroNyx: Private AI & Secure Chat',
+      applicationCategory: 'CommunicationApplication',
       operatingSystem: 'iOS, Android, macOS, Windows',
-      url: 'https://app.aeronyx.network/',
+      url: SITE_ORIGIN,
       downloadUrl: `${SITE_ORIGIN}/privacy-network#privacy-access`,
-      description: entityDescription,
+      installUrl: 'https://apps.apple.com/app/id6736854944',
+      sameAs: ['https://apps.apple.com/app/id6736854944'],
+      softwareHelp: { '@type': 'CreativeWork', url: 'https://docs.aeronyx.network/' },
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      featureList: [
+        'Encrypted messaging, groups and calls',
+        'VPN through AeroNyx nodes',
+        'Private AI assistant (Nyx) with confidential-compute inference',
+        'Multi-chain wallet whose keys stay on the device',
+      ],
+      description: ENTITY_DESCRIPTION,
       publisher: { '@id': ENTITY_ID },
     },
   ],
@@ -229,15 +249,15 @@ const mergeStructuredData = (baseData, extraItems) => {
 };
 
 const SEO = ({ 
-  title = 'AeroNyx | Encrypted coordination layer for autonomous agents',
-  description = 'AeroNyx lets humans, apps, and AI agents route traffic, exchange encrypted messages, preserve private memory, and coordinate work through a blind, open protocol.',
+  title = 'AeroNyx — messages, AI and money under one key',
+  description = 'One app for private messages, private AI and private money, on a network that can carry your data but cannot read it. Node software open source (AGPL-3.0).',
   canonicalUrl = 'https://aeronyx.network/',
   ogImage = 'https://aeronyx.network/og-image.png',
-  ogImageAlt = 'AeroNyx encrypted coordination layer for autonomous agents',
+  ogImageAlt = 'AeroNyx — messages, AI and money under one key',
   ogImageWidth = 1200,
   ogImageHeight = 630,
   ogType = 'website',
-  keywords = ['encrypted coordination layer', 'blind protocol', 'privacy network', 'private AI memory', 'encrypted messaging', 'agent coordination', 'open decentralized nodes'],
+  keywords = ['privacy network', 'encrypted messaging', 'VPN', 'private AI assistant', 'crypto wallet', 'blind relay', 'open source nodes'],
   structuredData,
   extraStructuredData,
   noIndex = false,
