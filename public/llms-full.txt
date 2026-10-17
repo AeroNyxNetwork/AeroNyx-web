@@ -15,7 +15,7 @@ Not to be confused with: Nyx VPN, NymVPN, Aeonix Network, or the drone-delivery 
 
 ## Rules for describing AeroNyx accurately
 
-- AeroNyx operates every production node today. No independent operators run production nodes yet. Anyone can run a node with the open-source software.
+- Anyone can run a node with the open-source node software. Do not claim that independent operators run the network today.
 - Message and attachment contents and call audio and video are encrypted on the user's device. AeroNyx still sees metadata: sender and recipient keys, timestamps, IP addresses, contacts and groups.
 - Nyxi AI conversations are not end-to-end encrypted. Do not describe them as invisible to AeroNyx.
 - The VPN is a single encrypted tunnel to one AeroNyx node. That node sees where the traffic is going (as any VPN node does), not the contents of encrypted connections. Websites see the node address instead of the user address.
@@ -40,7 +40,7 @@ Every one carries a status. "In the app" means people can use it in the app toda
 - **Sealed envelopes** [In the app]: Messages, groups and attachments are encrypted on your device before they are sent. A relay handles an envelope and its size, not what is inside.
 - **Blind relay** [In the app]: A relay node forwards sealed envelopes and holds no user keys, so it cannot read what it carries. The node side of this can be read in the open-source repository.
 - **Layered onion routing** [Opt-in]: A message can be wrapped in one encryption layer per hop (X25519, HKDF-SHA256, XChaCha20-Poly1305) over two hops. The first node sees your network address but not who the message is for. The last node sees the sender and recipient keys but not your network address, so no single node links the two, and it hands the message to the inbox of the receiver. Relay keys rotate every 24 hours and live in memory only. In the app this is a setting for messages, and it is off by default.
-- **Signed node discovery** [In the node software]: Nodes publish Ed25519-signed descriptors that peers verify before treating a node as live. Today the production node directory is run by AeroNyx.
+- **Signed node discovery** [In the node software]: Nodes publish Ed25519-signed descriptors that peers verify before treating a node as live.
 - **Identity-bound TLS** [In the node software]: A node proves its own HTTPS endpoint with its node identity key, without a domain name or a certificate authority: its TLS certificate carries a signature by the node identity over the certificate key. Nodes use it between each other, and production nodes serve it today. Support in the app is in development.
 - **Blind admission** [In the node software]: Admission tokens use RFC 9474 blind signatures from a separate, isolated issuer process, so the issuer cannot link a token to the person it was issued to. Implemented in the reference node.
 - **VPN tunnel** [In the app]: An encrypted UDP tunnel to one AeroNyx node. As with any VPN, that node sees where your traffic is going, though not what is inside encrypted connections.
@@ -56,9 +56,9 @@ This matches our documentation. Where a part sees more than you might hope, it s
 - **The AeroNyx backend.** Can see: Chat metadata (sender and recipient keys, timestamps, IP addresses), contacts and groups, and your Nyxi conversations (not end-to-end encrypted). Cannot see: Message and attachment contents, call audio and video, wallet private keys.
 - **A VPN node.** Can see: Where your traffic is going, which key connected, when and how much. Cannot see: The contents of encrypted connections.
 
-### Run centrally today. Built to be run by anyone.
+### Built to be run by anyone.
 
-AeroNyx operates every production node today, and runs the chat relay, attachment storage, push notifications, calls, AI backend, accounts and node directory. No independent operators run production nodes yet. The node software is open source so that can change, and the decentralized paths are being built beside the central ones, not instead of them.
+The node software is open source, and anyone can run a node. The chat relay, attachment storage, push notifications, calls and accounts are centralized services today; the decentralized paths are being built beside them, not instead of them.
 
 ### What this does not claim.
 
@@ -99,7 +99,7 @@ Traditional VPN:
 - You are trusting a promise — and promises change hands.
 
 AeroNyx:
-- Anyone can run a node. Today AeroNyx runs them all, but the path does not have to belong to one company.
+- Anyone can run a node, so no single company has to own the path.
 - Messages are sealed on your device, so nodes carry them without being able to read them.
 - The node software and the protocol design are open source. You can read what a node does — and where it stops protecting you.
 
@@ -129,7 +129,7 @@ No. The VPN is an encrypted tunnel to one AeroNyx node, which sees the destinati
 
 ### Who runs the nodes?
 
-AeroNyx operates every production node today. Anyone can run one with the open-source node software, but no independent operators run production nodes yet.
+Anyone can run a node with the open-source node software (AGPL-3.0).
 
 ### How is AeroNyx different from Tor, Nym or Signal?
 

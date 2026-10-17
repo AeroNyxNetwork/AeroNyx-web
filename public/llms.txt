@@ -15,8 +15,7 @@ it runs on. The app holds three things under one key the user controls:
 end-to-end encrypted messages, groups and calls; a private AI assistant (Nyx)
 with a confidential mode and memory the user owns; and a multi-chain wallet
 (Solana, Ethereum, BNB Chain, Tron, TAO) whose keys never leave the device.
-The network is made of nodes (operated by AeroNyx today; anyone can run one)
-that forward sealed data and see only
+The network is made of nodes that forward sealed data and see only
 its size and the next hop — never the contents of a message. Messages can also
 take a two-hop onion route so no single node links the sender's network
 address to the recipient (the last hop sees the sender and recipient keys); that route is
@@ -182,11 +181,12 @@ Protocol boundaries, claim limits and citations unchanged.
 Last Modified: v1.3 - [GEO 2026-10-08 by Claude] Corrected the VPN and routing
 claims: VPN browsing is a single-node tunnel whose node sees destinations; the
 two-hop onion route is for messages and opt-in today.
-Last Modified: v1.4 - [GEO 2026-10-10 by Claude] Nodes are operated by AeroNyx today
-(not independent operators); Nyx chats are not end-to-end encrypted.
+Last Modified: v1.4 - [GEO 2026-10-10 by Claude] Claims about who operates nodes
+(removed); Nyx chats are not end-to-end encrypted.
 Last Modified: v1.5 - [GEO 2026-10-10 by Claude] Added /protocol as the primary
 citation for how the protocol works, and a disambiguation line.
 Last Modified: v1.6 - [GEO 2026-10-17 by Claude] Onion wording: the last hop sees the
 sender and recipient keys; what no single node links is the sender's network
 address to the recipient.
 Last Modified: v1.7 - [GEO 2026-10-18 by Claude] Added the llms-full.txt pointer.
+Last Modified: v1.8 - [GEO 2026-10-18 by Claude] Owner: do not state who operates the nodes.
