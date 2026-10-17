@@ -58,6 +58,7 @@ const SOURCE_LINKS = [
   `${REPO}/tree/main/crates/aeronyx-server`,
   `${REPO}/blob/main/crates/aeronyx-core/src/protocol/onion.rs`,
   `${REPO}/blob/main/crates/aeronyx-core/src/protocol/discovery.rs`,
+  `${REPO}/tree/main/crates/aeronyx-node-tls`,
   `${REPO}/tree/main/crates/aeronyx-blind-issuer`,
   `${REPO}/tree/main/crates/aeronyx-transport`,
   `${DOCS}/en/docs/what-is-aeronyx`,
