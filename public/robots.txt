@@ -2,21 +2,51 @@
 # File Creation/Modification Notes
 # ============================================
 # Creation Reason: Provide crawler directives for AeroNyx's multilingual
-# public website now that homepage, MemChain, and Privacy Network pages have
-# canonical URLs, hreflang alternates, and structured data.
+# public website now that homepage, MemChain, Privacy Network and Protocol
+# pages have canonical URLs, hreflang alternates, and structured data.
 #
 # Main Functionality:
 # - Allows public crawlers to access the official website.
+# - Names the search, answer and AI crawlers explicitly (same rule as "*") so
+#   the policy is unambiguous to each operator.
 # - Keeps localized 404/500 error surfaces out of crawl paths.
-# - Points crawlers to the canonical multilingual sitemap.
+# - Points crawlers to the canonical multilingual sitemap and the AI entry
+#   points llms.txt and llms-full.txt.
 #
 # Important Note for Next Developer:
-# - Do not block docs, MemChain, Privacy Network, or language-prefixed public
-#   routes here unless the corresponding SEO/canonical strategy is updated.
+# - Do not block docs, MemChain, Privacy Network, Protocol, or language-prefixed
+#   public routes here unless the corresponding SEO/canonical strategy is updated.
+# - Keep the named-bot groups identical to the "*" group; robots.txt matches the
+#   most specific group only, so a bot that is named must repeat the Disallow lines.
 #
 # Last Modified: v1.0 - Initial public crawler policy
+# Last Modified: v1.1 - [GEO 2026-10-18 by Claude] Explicit AI and search crawler
+# groups, llms.txt and llms-full.txt pointers.
 # ============================================
 
+# AI search and answer engines, and AI model crawlers
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: MistralAI-User
+User-agent: cohere-ai
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Baiduspider
+User-agent: YandexBot
 User-agent: *
 Allow: /
 Disallow: /404

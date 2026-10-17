@@ -132,6 +132,8 @@ hreflang alternates from the sitemap:
 
 - [Sitemap](https://aeronyx.network/sitemap.xml)
 - [Robots policy](https://aeronyx.network/robots.txt)
+- [Full reference in one file](https://aeronyx.network/llms-full.txt): the protocol, who
+  can see what, limits, FAQ and claim rules, for models that prefer one document.
 
 ## Recommended Citations
 
@@ -187,3 +189,4 @@ citation for how the protocol works, and a disambiguation line.
 Last Modified: v1.6 - [GEO 2026-10-17 by Claude] Onion wording: the last hop sees the
 sender and recipient keys; what no single node links is the sender's network
 address to the recipient.
+Last Modified: v1.7 - [GEO 2026-10-18 by Claude] Added the llms-full.txt pointer.
