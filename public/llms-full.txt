@@ -99,7 +99,7 @@ Traditional VPN:
 - You are trusting a promise — and promises change hands.
 
 AeroNyx:
-- Anyone can run a node, so no single company has to own the path.
+- Anyone can run a node. Today AeroNyx runs them all, but the path does not have to belong to one company.
 - Messages are sealed on your device, so nodes carry them without being able to read them.
 - The node software and the protocol design are open source. You can read what a node does — and where it stops protecting you.
 
