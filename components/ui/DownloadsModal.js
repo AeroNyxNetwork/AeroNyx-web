@@ -149,10 +149,10 @@ export const RELEASE_CHANNELS = Object.freeze({
     sha256: '08a591b62dd1a18d9753ee2d7f04e0570b6168eb7e13125d36a9ded6df0f1aa8'
   }),
   Android: Object.freeze({
-    build: '50',
-    downloadUrl: 'https://v1.aeronyx.network/downloads/releases/1.0.18-50/android/AeroNyx-1.0.18-50-android-arm64.apk',
-    filename: 'AeroNyx-1.0.18-50-android-arm64.apk',
-    sha256: 'ccdd78f2762285d891719fc57c4d44dceb3ccc54ee8c37ba37462e41071d64a4'
+    build: '51',
+    downloadUrl: 'https://v1.aeronyx.network/downloads/releases/1.0.18-51/android/AeroNyx-1.0.18-51-android-arm64.apk',
+    filename: 'AeroNyx-1.0.18-51-android-arm64.apk',
+    sha256: '9f0c09528c78f1be3ecb650c4ebb6ba86b334d84bab68ca03ea800621069b0ce'
   }),
   iOS: Object.freeze({
     downloadUrl: 'https://apps.apple.com/us/app/aeronyx-ai-vpn-chat-wallet/id6736854944'
