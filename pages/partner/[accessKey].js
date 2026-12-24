@@ -2255,7 +2255,7 @@ function releaseArtifactsForReview(copy) {
   return Object.entries(RELEASE_CHANNELS).map(([platform, artifact]) => ({
     platform,
     version: RELEASE_VERSION,
-    build: RELEASE_BUILD,
+    build: artifact.build || RELEASE_BUILD,
     filename: artifact.filename || null,
     download_url: artifact.downloadUrl,
     sha256: artifact.sha256 || null,

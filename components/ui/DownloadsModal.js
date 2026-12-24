@@ -149,9 +149,10 @@ export const RELEASE_CHANNELS = Object.freeze({
     sha256: '08a591b62dd1a18d9753ee2d7f04e0570b6168eb7e13125d36a9ded6df0f1aa8'
   }),
   Android: Object.freeze({
-    downloadUrl: 'https://v1.aeronyx.network/downloads/releases/1.0.18-14/android/AeroNyx-1.0.18-14-android-arm64.apk',
-    filename: 'AeroNyx-1.0.18-14-android-arm64.apk',
-    sha256: '37b3700ad91cf5724917c0b0b1008faa0b5f31768ac73d2d9f5298ea738a1d3b'
+    build: '50',
+    downloadUrl: 'https://v1.aeronyx.network/downloads/releases/1.0.18-50/android/AeroNyx-1.0.18-50-android-arm64.apk',
+    filename: 'AeroNyx-1.0.18-50-android-arm64.apk',
+    sha256: 'ccdd78f2762285d891719fc57c4d44dceb3ccc54ee8c37ba37462e41071d64a4'
   }),
   iOS: Object.freeze({
     downloadUrl: 'https://apps.apple.com/us/app/aeronyx-ai-vpn-chat-wallet/id6736854944'
@@ -412,7 +413,7 @@ const DownloadsModal = ({ isOpen, onClose }) => {
     },
     {
       name: "Android",
-      version: `${copy.versionLabel}: ${RELEASE_VERSION} (${RELEASE_BUILD}) · ARM64 APK · 65 MB`,
+      version: `${copy.versionLabel}: ${RELEASE_VERSION} (${RELEASE_CHANNELS.Android.build}) · ARM64 APK · 81 MB`,
       icon: AndroidIcon,
       available: true,
       ...RELEASE_CHANNELS.Android
